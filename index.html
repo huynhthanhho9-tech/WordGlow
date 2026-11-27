@@ -883,6 +883,39 @@ const LESSONS = [
     29:{w:"laugh", ipa:"/lɑːf/", type:"động từ", vi:"cười (thành tiếng)", note:"gh đọc /f/. Quá khứ: laughed /lɑːft/."},
     30:{w:"forgot", ipa:"/fəˈɡɒt/", type:"động từ (quá khứ)", vi:"đã quên", note:"forget – forgot – forgotten. forget about something = quên chuyện gì."}
   }
+},
+{
+  id:"speaking-u3-education-changes",
+  cls:"ielts",
+  skill:"speaking",
+  unit:"Unit 3",
+  kind:"IELTS Speaking · Unit 3 · Education and Employment",
+  title:"How Education Has Changed",
+  prompt:"Bài nói mẫu về <b>sự thay đổi của hệ thống giáo dục</b>. Chú ý cách so sánh quá khứ và hiện tại (When they were students… Now…) và cách đưa ví dụ (For example…).",
+  paragraphs:[
+"### 01|Talk about how the education system in your country has changed.",
+"I think the [[education system|1]] in Vietnam has [[changed|2]] [[quite a lot|3]] [[since|4]] my parents were at school. When they were students, most lessons [[involved|5]] listening to the teacher and copying [[notes|6]] from the board. Now, in some schools, students have more chances to work in groups, [[give presentations|7]] and use technology in class.",
+"For example, in my English class, we often [[work in pairs|8]] to [[make short videos|9]] about our [[neighbourhood|10]]. I have to write a few [[lines|11]] and practise [[saying them out loud|12]]. I find this more [[enjoyable|13]] than doing exercises in the [[textbook|14]]. Exams are still a big [[part|15]] of school life, and some students feel a lot of [[pressure|16]]. Still, I think these activities help us use what we learn [[in real situations|17]]."
+  ],
+  words:{
+    1:{w:"education system", ipa:"/ˌedʒuˈkeɪʃn ˈsɪstəm/", type:"cụm danh từ", vi:"hệ thống giáo dục", note:"the education system in Vietnam = hệ thống giáo dục ở Việt Nam."},
+    2:{w:"change", ipa:"/tʃeɪndʒ/", type:"động từ", vi:"thay đổi", note:"has changed (hiện tại hoàn thành) đi với since + mốc thời gian."},
+    3:{w:"quite a lot", ipa:"/kwaɪt ə lɒt/", type:"cụm trạng từ", vi:"khá nhiều", note:"Đặt sau động từ: has changed quite a lot."},
+    4:{w:"since", ipa:"/sɪns/", type:"giới từ / liên từ", vi:"kể từ khi", note:"since + mốc thời gian hoặc mệnh đề: since my parents were at school. Đi với thì hiện tại hoàn thành."},
+    5:{w:"involve", ipa:"/ɪnˈvɒlv/", type:"động từ", vi:"bao gồm, liên quan đến", note:"involve + V-ing: lessons involved listening = các tiết học chủ yếu là nghe."},
+    6:{w:"notes", ipa:"/nəʊts/", type:"danh từ", vi:"ghi chép, bài ghi", note:"copy notes from the board = chép bài trên bảng. take notes = ghi chép."},
+    7:{w:"give presentations", ipa:"/ɡɪv ˌpreznˈteɪʃnz/", type:"cụm động từ", vi:"thuyết trình", note:"Dùng give (hoặc make) a presentation, không dùng do."},
+    8:{w:"work in pairs", ipa:"/wɜːk ɪn peəz/", type:"cụm động từ", vi:"làm việc theo cặp", note:"Tương tự: work in groups = làm việc nhóm."},
+    9:{w:"make short videos", ipa:"/meɪk ʃɔːt ˈvɪdiəʊz/", type:"cụm động từ", vi:"làm video ngắn", note:"make a video = quay, làm một video."},
+    10:{w:"neighbourhood", ipa:"/ˈneɪbəhʊd/", type:"danh từ", vi:"khu phố, khu dân cư", note:"Anh-Mỹ viết neighborhood. gh câm."},
+    11:{w:"lines", ipa:"/laɪnz/", type:"danh từ", vi:"vài dòng, lời thoại", note:"write a few lines = viết vài dòng. Trong phim, lines = lời thoại."},
+    12:{w:"say them out loud", ipa:"/seɪ ðəm aʊt laʊd/", type:"cụm động từ", vi:"đọc to lên, nói thành tiếng", note:"practise + V-ing: practise saying them out loud. out loud = thành tiếng."},
+    13:{w:"enjoyable", ipa:"/ɪnˈdʒɔɪəbl/", type:"tính từ", vi:"thú vị, mang lại niềm vui", note:"more enjoyable than … = thú vị hơn … Động từ: enjoy."},
+    14:{w:"textbook", ipa:"/ˈtekstbʊk/", type:"danh từ", vi:"sách giáo khoa", note:"exercises in the textbook = bài tập trong sách."},
+    15:{w:"part", ipa:"/pɑːt/", type:"danh từ", vi:"phần, một phần", note:"a big part of school life = một phần quan trọng của đời sống học đường."},
+    16:{w:"pressure", ipa:"/ˈpreʃə/", type:"danh từ", vi:"áp lực", note:"feel pressure / be under pressure = chịu áp lực. exam pressure = áp lực thi cử."},
+    17:{w:"in real situations", ipa:"/ɪn rɪəl ˌsɪtʃuˈeɪʃnz/", type:"cụm trạng từ", vi:"trong tình huống thực tế", note:"use what we learn in real situations = vận dụng điều đã học vào thực tế."}
+  }
 }
 ];
 
@@ -1509,7 +1542,7 @@ function route(){ const _au=document.getElementById("lessonAudio"); if(_au) _au.
 }
 window.addEventListener("hashchange",route);
 setAccent(accent); route();
-const APP_VERSION="24";
+const APP_VERSION="25";
 /* --- leaderboard (Google Sheets) --- */
 const SCORE_URL=""; // dán link Web app của Google Apps Script vào đây
 function award(state,game,raw,xp){
