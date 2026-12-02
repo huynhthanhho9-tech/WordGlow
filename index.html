@@ -969,6 +969,39 @@ const LESSONS = [
     31:{w:"definitely", ipa:"/ˈdefɪnətli/", type:"trạng từ", vi:"chắc chắn", note:"It was definitely … = chắc chắn đó là …"},
     32:{w:"memorable", ipa:"/ˈmemərəbl/", type:"tính từ", vi:"đáng nhớ", note:"a memorable experience = một trải nghiệm đáng nhớ. Động từ: remember / memorise."}
   }
+},
+{
+  id:"b1-unit14-films-shows",
+  cls:"b1",
+  skill:"vocabulary",
+  unit:"Unit 14",
+  kind:"B1 · Vocabulary · Unit 14 · On Screen",
+  title:"Talking about Films and Shows",
+  prompt:"Đọc đoạn văn kể về một bộ phim truyền hình. Chú ý các từ dùng để <b>nói về phim và chương trình</b> (series, trailer, review, plot, character, soundtrack, clip). Bấm vào từ được tô màu để xem nghĩa và nghe phát âm.",
+  paragraphs:[
+"Last weekend, I watched an interesting TV [[series|1]] with my friends. Before watching it, I saw a [[trailer|2]] and read [[a positive review|3]] on the Internet. The [[plot|4]] is about a young boy who wants to [[become|5]] a [[famous|6]] singer. My [[favourite|7]] [[character|8]] is the boy because he is [[brave|9]] and never [[gives up|10]] on his [[dreams|11]].",
+"I also love the [[soundtrack|12]] because the songs are beautiful and [[emotional|13]]. After watching the series, I [[shared|14]] a short [[clip|15]] with my friends. I think this series is [[worth|16]] watching because it teaches us to [[believe|17]] in [[ourselves|18]]."
+  ],
+  words:{
+    1:{w:"series", ipa:"/ˈsɪəriːz/", type:"danh từ", vi:"loạt phim, phim bộ (nhiều tập)", note:"Số ít và số nhiều giống nhau: one series, two series. a TV series = phim truyền hình nhiều tập."},
+    2:{w:"trailer", ipa:"/ˈtreɪlə/", type:"danh từ", vi:"đoạn giới thiệu phim", note:"watch / see a trailer = xem đoạn giới thiệu."},
+    3:{w:"a positive review", ipa:"/ə ˈpɒzətɪv rɪˈvjuː/", type:"cụm danh từ", vi:"một bài đánh giá tích cực", note:"review = bài nhận xét, đánh giá. Trái nghĩa: a negative review."},
+    4:{w:"plot", ipa:"/plɒt/", type:"danh từ", vi:"cốt truyện", note:"The plot is about … = Cốt truyện kể về …"},
+    5:{w:"become", ipa:"/bɪˈkʌm/", type:"động từ", vi:"trở thành", note:"become – became – become. become + danh từ / tính từ."},
+    6:{w:"famous", ipa:"/ˈfeɪməs/", type:"tính từ", vi:"nổi tiếng", note:"famous for something = nổi tiếng vì điều gì."},
+    7:{w:"favourite", ipa:"/ˈfeɪvərɪt/", type:"tính từ", vi:"yêu thích nhất", note:"Anh-Mỹ viết favorite."},
+    8:{w:"character", ipa:"/ˈkærəktə/", type:"danh từ", vi:"nhân vật", note:"ch đọc /k/. main character = nhân vật chính."},
+    9:{w:"brave", ipa:"/breɪv/", type:"tính từ", vi:"dũng cảm", note:"Danh từ: bravery."},
+    10:{w:"give up", ipa:"/ɡɪv ʌp/", type:"cụm động từ", vi:"từ bỏ, bỏ cuộc", note:"give up on something = từ bỏ điều gì. Trong bài: never gives up on his dreams."},
+    11:{w:"dreams", ipa:"/driːmz/", type:"danh từ", vi:"ước mơ", note:"follow your dreams = theo đuổi ước mơ."},
+    12:{w:"soundtrack", ipa:"/ˈsaʊndtræk/", type:"danh từ", vi:"nhạc phim", note:"Tập hợp các bài hát, bản nhạc trong một bộ phim."},
+    13:{w:"emotional", ipa:"/ɪˈməʊʃənl/", type:"tính từ", vi:"giàu cảm xúc, cảm động", note:"Danh từ: emotion (cảm xúc)."},
+    14:{w:"share", ipa:"/ʃeə/", type:"động từ", vi:"chia sẻ", note:"share something with somebody. Quá khứ: shared."},
+    15:{w:"clip", ipa:"/klɪp/", type:"danh từ", vi:"đoạn phim ngắn", note:"a short clip = một đoạn video ngắn."},
+    16:{w:"worth", ipa:"/wɜːθ/", type:"tính từ", vi:"đáng (để làm gì)", note:"be worth + V-ing: worth watching = đáng xem."},
+    17:{w:"believe", ipa:"/bɪˈliːv/", type:"động từ", vi:"tin, tin tưởng", note:"believe in somebody/something = tin tưởng vào ai, điều gì."},
+    18:{w:"ourselves", ipa:"/aʊəˈselvz/", type:"đại từ phản thân", vi:"chính chúng ta", note:"believe in ourselves = tin vào bản thân mình."}
+  }
 }
 ];
 
@@ -1595,7 +1628,7 @@ function route(){ const _au=document.getElementById("lessonAudio"); if(_au) _au.
 }
 window.addEventListener("hashchange",route);
 setAccent(accent); route();
-const APP_VERSION="26";
+const APP_VERSION="27";
 /* --- leaderboard (Google Sheets) --- */
 const SCORE_URL=""; // dán link Web app của Google Apps Script vào đây
 function award(state,game,raw,xp){
