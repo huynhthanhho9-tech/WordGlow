@@ -1002,6 +1002,31 @@ const LESSONS = [
     17:{w:"believe", ipa:"/bɪˈliːv/", type:"động từ", vi:"tin, tin tưởng", note:"believe in somebody/something = tin tưởng vào ai, điều gì."},
     18:{w:"ourselves", ipa:"/aʊəˈselvz/", type:"đại từ phản thân", vi:"chính chúng ta", note:"believe in ourselves = tin vào bản thân mình."}
   }
+},
+{
+  id:"reading-u4-food-regularly",
+  cls:"ielts",
+  skill:"reading",
+  unit:"Unit 4",
+  kind:"IELTS · Unit 4 · Food and Drink",
+  title:"Foods I Eat Regularly",
+  prompt:"Đọc câu trả lời mẫu về <b>những món ăn hằng ngày</b>. Chú ý các cụm từ về <b>chế độ ăn uống lành mạnh</b> (a balanced diet, stay healthy, get enough vitamins). Bấm vào cụm từ được tô màu để xem nghĩa và nghe phát âm.",
+  paragraphs:[
+"### 1|Which of the foods above do you eat regularly?",
+"Well, I usually eat rice, meat and vegetables [[on a daily basis|1]] because they are an important part of my [[diet|2]]. I often have rice with chicken, fish or vegetable soup for lunch and dinner. For breakfast, I prefer eating noodles or bread because they are [[convenient|3]] and easy to prepare. [[Besides that|4]], I also try to eat fresh fruit every day to get enough [[vitamins|5]]. I think [[maintaining|6]] a [[balanced diet|7]] is important because it helps me [[stay healthy|8]] and have enough [[energy|9]] for studying and other [[daily activities|10]]."
+  ],
+  words:{
+    1:{w:"on a daily basis", ipa:"/ɒn ə ˈdeɪli ˈbeɪsɪs/", type:"cụm trạng từ", vi:"hằng ngày", note:"Trang trọng hơn every day. Tương tự: on a regular basis = thường xuyên."},
+    2:{w:"diet", ipa:"/ˈdaɪət/", type:"danh từ", vi:"chế độ ăn uống", note:"diet = những gì bạn ăn hằng ngày (không chỉ là ăn kiêng). be on a diet = đang ăn kiêng."},
+    3:{w:"convenient", ipa:"/kənˈviːniənt/", type:"tính từ", vi:"tiện lợi", note:"Danh từ: convenience. Trái nghĩa: inconvenient."},
+    4:{w:"Besides that", ipa:"/bɪˈsaɪdz ðæt/", type:"cụm nối", vi:"ngoài ra, bên cạnh đó", note:"Dùng để thêm ý. Đừng nhầm besides (ngoài ra) với beside (bên cạnh, chỉ vị trí)."},
+    5:{w:"vitamins", ipa:"/ˈvɪtəmɪnz/", type:"danh từ", vi:"vitamin", note:"Anh-Anh đọc /ˈvɪtəmɪn/, Anh-Mỹ đọc /ˈvaɪtəmɪn/. get enough vitamins = nạp đủ vitamin."},
+    6:{w:"maintain", ipa:"/meɪnˈteɪn/", type:"động từ", vi:"duy trì", note:"maintaining (V-ing) làm chủ ngữ: Maintaining a balanced diet is important."},
+    7:{w:"balanced diet", ipa:"/ˈbælənst ˈdaɪət/", type:"cụm danh từ", vi:"chế độ ăn cân bằng", note:"Cụm rất hay dùng cho chủ đề Food. -ed trong balanced đọc /t/."},
+    8:{w:"stay healthy", ipa:"/steɪ ˈhelθi/", type:"cụm động từ", vi:"giữ sức khỏe", note:"stay + tính từ: stay healthy, stay fit, stay calm."},
+    9:{w:"energy", ipa:"/ˈenədʒi/", type:"danh từ", vi:"năng lượng, sức lực", note:"have enough energy for something = có đủ sức cho việc gì."},
+    10:{w:"daily activities", ipa:"/ˈdeɪli ækˈtɪvətiz/", type:"cụm danh từ", vi:"các hoạt động hằng ngày", note:"daily (tính từ) = hằng ngày, đứng trước danh từ."}
+  }
 }
 ];
 
@@ -1556,7 +1581,7 @@ function showTab(t){
 }
 /* Unit trong từng mục. Bài học thuộc unit nào thì thêm unit:"Unit 2" vào bài đó. */
 const UNITS={
-  ielts:{ listening:["Unit 2"], speaking:["Unit 2","Unit 3"] },
+  ielts:{ listening:["Unit 2"], speaking:["Unit 2","Unit 3"], reading:["Unit 4"] },
   b1:{ vocabulary:["Unit 12","Unit 13","Unit 14"] }
 };
 /* Lớp học: mỗi lớp có mã riêng (lưu dạng mã hóa). Bài học thuộc lớp nào thì ghi cls:"ielts" hoặc cls:"b1". */
@@ -1628,7 +1653,7 @@ function route(){ const _au=document.getElementById("lessonAudio"); if(_au) _au.
 }
 window.addEventListener("hashchange",route);
 setAccent(accent); route();
-const APP_VERSION="27";
+const APP_VERSION="28";
 /* --- leaderboard (Google Sheets) --- */
 const SCORE_URL=""; // dán link Web app của Google Apps Script vào đây
 function award(state,game,raw,xp){
