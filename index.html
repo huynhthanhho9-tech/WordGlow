@@ -1029,11 +1029,11 @@ const LESSONS = [
   }
 },
 {
-  id:"b1-unit14-computer-phrases",
+  id:"b1-unit15-computer-phrases",
   cls:"b1",
   skill:"vocabulary",
-  unit:"Unit 14",
-  kind:"B1 · Vocabulary · Unit 14 · Digital Life",
+  unit:"Unit 15",
+  kind:"B1 · Vocabulary · Unit 15 · Digital Life",
   title:"Computer Phrases",
   prompt:"Đọc đoạn văn về cách dùng <b>internet và máy tính</b> hằng ngày. Chú ý các cụm động từ đi với máy tính (share links, upload photos, download podcasts, install apps, delete a file, do a search). Bấm vào từ được tô màu để xem nghĩa và nghe phát âm.",
   paragraphs:[
@@ -1619,7 +1619,7 @@ function showTab(t){
 /* Unit trong từng mục. Bài học thuộc unit nào thì thêm unit:"Unit 2" vào bài đó. */
 const UNITS={
   ielts:{ listening:["Unit 2"], speaking:["Unit 2","Unit 3"], reading:["Unit 4"] },
-  b1:{ vocabulary:["Unit 12","Unit 13","Unit 14"] }
+  b1:{ vocabulary:["Unit 12","Unit 13","Unit 14","Unit 15"] }
 };
 /* Lớp học: mỗi lớp có mã riêng (lưu dạng mã hóa). Bài học thuộc lớp nào thì ghi cls:"ielts" hoặc cls:"b1". */
 const CLASSES={ ielts:{name:"IELTS", hash:"317c83e5"}, b1:{name:"B1", hash:"a9c78b91"} };
@@ -1690,7 +1690,7 @@ function route(){ const _au=document.getElementById("lessonAudio"); if(_au) _au.
 }
 window.addEventListener("hashchange",route);
 setAccent(accent); route();
-const APP_VERSION="29";
+const APP_VERSION="30";
 /* --- leaderboard (Google Sheets) --- */
 const SCORE_URL=""; // dán link Web app của Google Apps Script vào đây
 function award(state,game,raw,xp){
